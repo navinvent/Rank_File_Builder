@@ -1,0 +1,19 @@
+# Built outputs -- regenerate with R/run_rank.R
+out/
+output/
+*.rnk
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.vdoc.*
+# Never commit expression data
+*.rds
+*.rda
+*.gct
+*.cls
+*.h5ad
+*.loom
+*.bam
+quant.sf
